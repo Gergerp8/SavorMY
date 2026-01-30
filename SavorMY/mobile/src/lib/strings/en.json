@@ -1,0 +1,17 @@
+{
+  "app_name": "SavorMY",
+  "login_title": "Welcome",
+  "login_subtitle": "Demo login for now",
+  "continue": "Continue",
+  "tabs_plan": "Plan",
+  "tabs_pantry": "Pantry",
+  "tabs_coach": "Coach",
+  "tabs_grocery": "Grocery",
+  "tabs_stats": "Stats",
+  "settings": "Settings",
+  "debug": "Debug",
+  "ping_backend": "Ping Backend",
+  "camera": "Camera",
+  "recipe": "Recipe",
+  "error_generic": "Something went wrong"
+}

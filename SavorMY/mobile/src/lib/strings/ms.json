@@ -1,0 +1,17 @@
+{
+  "app_name": "SavorMY",
+  "login_title": "Selamat datang",
+  "login_subtitle": "Log masuk demo buat masa ini",
+  "continue": "Teruskan",
+  "tabs_plan": "Pelan",
+  "tabs_pantry": "Pantri",
+  "tabs_coach": "Jurulatih",
+  "tabs_grocery": "Runcit",
+  "tabs_stats": "Stat",
+  "settings": "Tetapan",
+  "debug": "Debug",
+  "ping_backend": "Uji Backend",
+  "camera": "Kamera",
+  "recipe": "Resipi",
+  "error_generic": "Ada ralat berlaku"
+}
